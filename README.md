@@ -1,3 +1,3 @@
 # Drumolingo
 
-Support page and privacy policy for the Drumolingo iOS app, published at https://liam-macias.github.io/drumolingo/
+Support page and privacy policy for the Drumolingo iOS app, published at https://liamacias.github.io/drumolingo-site/
